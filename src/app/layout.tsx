@@ -11,18 +11,23 @@ const geist = Geist({ variable: "--font-geist", subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name}: ${site.tagline} Personal expense tracker and budget app`,
+    default: `${site.name}: ${site.tagline}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
   keywords: [
+    "vekivo",
+    "vekivo app",
     "expense tracker",
-    "budget app",
+    "expense manager app",
+    "budget planner app",
+    "personal budget tracker",
+    "money tracker app India",
+    "spending tracker",
+    "UPI expense tracker",
+    "salary balance tracker",
     "personal finance India",
     "track expenses in rupees",
-    "UPI expense tracker",
-    "monthly budget planner",
-    "SpendWise",
   ],
   applicationName: site.name,
   authors: [{ name: site.name }],
@@ -49,7 +54,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0B7A5E",
+  themeColor: "#0E6B63",
   width: "device-width",
   initialScale: 1,
 };
@@ -57,7 +62,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-IN" className={`${geist.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col bg-[#F6F8FA] text-[#101828]">
+      <body className="flex min-h-full flex-col bg-pearl text-ink">
         <JsonLd
           data={{
             "@context": "https://schema.org",

@@ -4,21 +4,21 @@ import { JsonLd } from "@/components/JsonLd";
 import { absoluteUrl, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "FAQ: common questions about SpendWise",
+  title: "FAQ",
   description:
-    "Answers to common questions about SpendWise: creating an account, tracking UPI payments, setting budgets and alerts, currency, and privacy.",
+    "Answers to common questions about VEKIVO: creating an account, tracking UPI payments, setting budgets and alerts, currency, and privacy.",
   alternates: { canonical: "/faq" },
   openGraph: { url: absoluteUrl("/faq") },
 };
 
 const faqs = [
   {
-    q: "Is SpendWise free?",
-    a: "SpendWise is free to start. Creating an account and tracking your expenses, budgets, and insights does not require a payment.",
+    q: "Is VEKIVO free?",
+    a: "VEKIVO is free to start. Creating an account and tracking your expenses, budgets, and insights does not require a payment.",
   },
   {
     q: "What currency does it use?",
-    a: "SpendWise shows all amounts in Indian rupees (₹).",
+    a: "VEKIVO shows all amounts in Indian rupees (₹).",
   },
   {
     q: "How do I create an account?",
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "What is the duplicate warning?",
-    a: "Before saving an expense, SpendWise checks for one that looks the same. If it finds a match, it asks you to confirm before saving it again, so a payment is not recorded twice by accident.",
+    a: "Before saving an expense, VEKIVO checks for one that looks the same. If it finds a match, it asks you to confirm before saving it again, so a payment is not recorded twice by accident.",
   },
   {
     q: "Can I see only the last few days or a particular month?",
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "Does it work on a computer?",
-    a: "Yes. SpendWise runs on Android phones and in a web browser, so you can use the same account on either.",
+    a: "Yes. VEKIVO runs on Android phones and in a web browser, so you can use the same account on either.",
   },
 ];
 
@@ -79,24 +79,24 @@ export default function FaqPage() {
       />
 
       <Section>
-        <dl className="mx-auto max-w-3xl divide-y divide-[#E2E8F0] rounded-2xl border border-[#E2E8F0] bg-white">
+        <dl className="mx-auto max-w-3xl divide-y divide-fog rounded-2xl border border-fog bg-white">
           {faqs.map((item) => (
             <div key={item.q} className="p-6">
-              <dt className="text-lg font-bold text-[#101828]">{item.q}</dt>
-              <dd className="mt-2 leading-relaxed text-[#3E4A5C]">{item.a}</dd>
+              <dt className="text-lg font-bold text-ink">{item.q}</dt>
+              <dd className="mt-2 leading-relaxed text-slate">{item.a}</dd>
             </div>
           ))}
         </dl>
       </Section>
 
       <section id="get-the-app" className="mx-auto max-w-3xl px-5 pb-4">
-        <h2 className="text-2xl font-extrabold text-[#101828]">Getting the app</h2>
-        <p className="mt-3 text-[#3E4A5C]">
-          Install SpendWise on your Android phone, or open it in a web browser. Download links will appear here once the app is published.
+        <h2 className="text-2xl font-bold text-ink">Getting the app</h2>
+        <p className="mt-3 text-slate">
+          Install VEKIVO on your Android phone, or open it in a web browser. Download links will appear here once the app is published.
         </p>
       </section>
 
-      <CallToAction title="Still have a question?" text="Explore the feature guide for a full picture of what SpendWise can do." />
+      <CallToAction title="Still have a question?" text="Explore the feature guide for a full picture of what VEKIVO can do." />
     </>
   );
 }

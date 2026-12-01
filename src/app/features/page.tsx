@@ -4,9 +4,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Features: expenses, budgets, insights and more",
+  title: "Features",
   description:
-    "Explore SpendWise features: expense logging with UPI and card tracking, monthly budgets with alerts, spending insights, salary-based balance, and search and date filters.",
+    "Explore VEKIVO features: expense logging with UPI and card tracking, monthly budgets with alerts, spending insights, salary-based balance, and search and date filters.",
   alternates: { canonical: "/features" },
   openGraph: { url: absoluteUrl("/features") },
 };
@@ -129,14 +129,14 @@ export default function FeaturesPage() {
       <PageHero
         eyebrow="Features"
         title="Everything you need to track spending and stay on budget"
-        lead="SpendWise keeps your expenses, budgets, and insights in one place, with a layout that works on a phone or a laptop."
+        lead="VEKIVO keeps your expenses, budgets, and insights in one place, with a layout that works on a phone or a laptop."
       />
 
       {groups.map((group, index) => (
         <Section key={group.id} id={group.id} title={group.title} intro={group.intro} tone={index % 2 === 0 ? "white" : "light"}>
           <div className="grid gap-6 md:grid-cols-2">
-            {group.items.map((item) => (
-              <FeatureCard key={item.title} icon="✓" title={item.title}>
+            {group.items.map((item, i) => (
+              <FeatureCard key={item.title} n={String(i + 1).padStart(2, "0")} title={item.title}>
                 {item.text}
               </FeatureCard>
             ))}

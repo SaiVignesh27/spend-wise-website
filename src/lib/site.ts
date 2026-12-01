@@ -1,9 +1,9 @@
 
 export const site = {
-  name: "SpendWise",
-  tagline: "Your money, clearly.",
+  name: "VEKIVO",
+  tagline: "Your money. Your clarity.",
   description:
-    "SpendWise is a personal finance app to log expenses, set monthly budgets, and see exactly where your money goes, in Indian rupees.",
+    "VEKIVO is a personal finance app to log expenses, set monthly budgets, and see exactly where your money goes, in Indian rupees.",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
   downloadUrl: process.env.NEXT_PUBLIC_APP_DOWNLOAD_URL ?? "/faq#get-the-app",
   locale: "en_IN",
@@ -12,7 +12,7 @@ export const site = {
 
 export const navLinks = [
   { href: "/features", label: "Features" },
-  { href: "/why-spendwise", label: "Why SpendWise" },
+  { href: "/why-vekivo", label: "Why VEKIVO" },
   { href: "/about", label: "About" },
   { href: "/faq", label: "FAQ" },
 ] as const;

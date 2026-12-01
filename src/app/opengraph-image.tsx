@@ -16,12 +16,12 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          background: "linear-gradient(135deg, #101828 0%, #0B7A5E 60%, #14A37F 100%)",
+          background: "linear-gradient(135deg, #111418 0%, #0E6B63 100%)",
           color: "white",
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ fontSize: 30, color: "#7CF2D0", letterSpacing: 4, textTransform: "uppercase" }}>
+        <div style={{ fontSize: 30, color: "#E4F2EF", letterSpacing: 4, textTransform: "uppercase" }}>
           Personal finance for India
         </div>
         <div style={{ fontSize: 96, fontWeight: 800, marginTop: 24 }}>{site.name}</div>
